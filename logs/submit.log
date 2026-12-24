@@ -1,0 +1,923 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-24T14:20:26+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-24T14:20:26+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001676 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001676 --output ./derivatives bash './code/run.sh' '.' '001676' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001676/draft/dandiset.yaml?versionId=POcYtE2NWGkm4BssZehOBEVl7E81nLii'"...
+2026-12-24T14:20:26+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001676 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210423T094718_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210419T105854_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210422T100546_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210420T174437_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210421T102538_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210426T171602_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210427T165147_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210429T171311_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210430T094439_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210428T190733_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210503T173403_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210505T195713_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210506T180823_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210504T160612_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210507T184451_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210511T162712_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210513T194158_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210512T172420_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210510T192710_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210514T191013_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210520T151610_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210517T151053_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210518T162326_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210521T151523_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210519T165648_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210525T170759_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210524T161936_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210527T164142_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210528T162319_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210526T171817_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210602T115150_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210601T111030_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210603T102653_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210531T175501_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210604T161415_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210607T155824_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210608T145904_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210609T153124_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210615T100554_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210616T110039_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210617T100512_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210618T101603_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210623T091853_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210621T101130_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210622T100545_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210624T101933_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210625T102600_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210629T115931_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210630T103049_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210701T100907_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210705T102926_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210928T101347_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210706T103623_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210707T102501_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210708T105550_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210709T103637_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210929T092703_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20210930T092825_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20211001T094034_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20211008T110837_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20211005T134327_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20211006T092639_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20211007T093447_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20211012T143745_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20211013T092212_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20211014T094620_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20211015T111814_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20211019T113454_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20211020T110612_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0642/sub-A0642_ses-20211021T145322_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220829T185721_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220831T101600_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220830T100848_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220901T114702_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220902T104801_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220905T142133_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220907T155454_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220906T162009_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220908T110205_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220909T104147_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220912T142349_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220913T145312_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220914T150611_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220915T154810_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220916T150320_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220919T154819_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220923T133233_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220926T145622_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220928T165408_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220929T114919_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220930T145051_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20220927T141601_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221003T170831_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221005T100923_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221004T133744_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221006T092829_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221007T100239_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221010T095715_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221011T092558_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221012T091610_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221013T093908_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221014T093854_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221017T084546_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221018T085448_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221019T090814_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221020T092649_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221021T094208_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221024T091449_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221025T093045_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221102T092933_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221027T092721_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221101T104715_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221103T084527_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221104T155911_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221107T131450_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221108T092622_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221109T102004_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221114T101446_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221110T093506_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221115T102401_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221116T103709_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221117T110207_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221122T160053_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221125T160316_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221121T121709_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221123T155715_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221124T160142_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221128T100731_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221130T102524_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221129T093958_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221201T112230_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221202T095636_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221206T091658_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221205T143533_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221207T101522_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221209T092758_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221208T105129_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221212T085120_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221213T100900_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221214T085749_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221215T095506_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0662/sub-A0662_ses-20221216T100845_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20221124T163208_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20221122T180718_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20221123T162616_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20221125T163002_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20221128T103924_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20221129T100639_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20221201T114953_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20221130T105302_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20221202T102632_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20221205T150249_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20221206T094256_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20221207T104252_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20221208T111628_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20221209T095340_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20221212T091725_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20221213T103650_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20221214T092547_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20221215T102039_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20221216T103450_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230109T095928_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230110T091139_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230113T095742_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230112T095314_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230111T100834_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230116T095855_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230117T090936_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230119T095244_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230120T092742_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230118T100934_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230124T091015_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230123T084928_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230125T093945_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230126T095630_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230127T094509_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230131T094812_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230201T095830_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230130T084846_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230202T101348_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230203T094257_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230207T094459_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230206T091159_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230208T095450_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230209T094033_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230210T095333_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230213T092118_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230217T094648_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230214T091320_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230215T101604_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230216T102100_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230220T091723_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230221T092255_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230224T092917_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230223T093235_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230222T093119_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230227T093009_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230228T092727_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230301T093704_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230303T092736_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230306T095059_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230302T093721_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230307T093939_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230308T083727_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230309T090740_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230315T090643_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230314T095050_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230313T094231_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230316T095353_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230320T073514_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230321T080920_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230322T084212_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230323T083826_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230327T084014_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230328T085224_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230330T090240_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0667/sub-A0667_ses-20230329T075418_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20221122T183842_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20221124T165949_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20221123T165247_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20221128T110523_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20221125T165621_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20221129T103141_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20221130T112039_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20221201T121616_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20221205T153043_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20221206T100734_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20221202T105258_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20221207T110744_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20221208T114238_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20221209T101834_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20221213T110731_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20221212T094233_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20221214T100527_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20221215T111046_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20221216T110321_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230109T102658_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230110T093640_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230112T101744_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230111T103323_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230113T103305_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230116T102826_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230117T093357_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230119T101805_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230118T103430_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230120T095234_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230123T092256_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230124T093502_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230125T100620_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230127T103102_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230130T091340_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230126T102214_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230131T101311_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230201T102417_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230202T103850_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230203T100748_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230207T100945_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230206T093755_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230209T100533_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230208T102033_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230210T101851_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230214T093808_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230213T094559_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230215T104125_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230216T104628_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230217T101209_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230220T094411_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230221T094932_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230222T095612_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230223T095748_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230224T095436_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230227T095553_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230228T095320_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230301T100233_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230302T102110_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230303T095237_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230306T101749_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230307T101034_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230308T090249_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230309T093219_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230313T100824_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230314T101759_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230316T101918_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230315T092955_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230321T083457_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230320T083313_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230322T090833_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230327T090637_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230323T090424_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230328T091737_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230329T082026_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20221123T172038_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20221122T190821_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0668/sub-A0668_ses-20230330T092809_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20221128T113741_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20221125T172230_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20221129T105813_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20221130T114833_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20221124T172540_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20221202T111935_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20221201T124317_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20221205T160403_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20221207T114316_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20221206T103235_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20221208T120832_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20221209T104337_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20221212T100649_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20221213T113324_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20221214T103154_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20221215T113548_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20221216T112855_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230109T105544_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230110T100854_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230111T105827_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230112T104200_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230113T105844_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230116T105355_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230117T095843_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230119T104255_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230118T110928_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230120T101645_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230124T095905_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230123T094908_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230126T110434_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230125T103115_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230127T105609_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230131T103738_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230130T093921_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230201T105059_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230203T103925_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230202T110645_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230207T103447_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230206T100404_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230208T104513_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230210T104413_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230213T101021_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230214T102302_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230209T103102_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230215T110625_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230216T111210_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230217T103748_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230221T101421_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230220T101012_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230222T102230_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230223T102247_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230224T101918_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230227T102013_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230228T101903_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230302T104537_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230301T102800_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230303T101644_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230307T103510_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230306T104347_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230308T092736_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230309T095648_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230313T103403_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230314T104600_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230316T104444_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230315T095305_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230320T091938_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230321T090110_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230323T094829_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230322T093428_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230327T093210_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230328T094340_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230329T084616_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0670/sub-A0670_ses-20230330T095444_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0671/sub-A0671_ses-20241111T085032_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0671/sub-A0671_ses-20241028T082822_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0671/sub-A0671_ses-20241104T082637_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0671/sub-A0671_ses-20241028T165006_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0671/sub-A0671_ses-20241118T082545_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0671/sub-A0671_ses-20241125T082820_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0676/sub-A0676_ses-20241028T172454_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0676/sub-A0676_ses-20241028T085353_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0676/sub-A0676_ses-20241104T085121_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0671/sub-A0671_ses-20241125T170329_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0676/sub-A0676_ses-20241111T082509_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0676/sub-A0676_ses-20241118T085220_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0678/sub-A0678_ses-20250108T075959_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0676/sub-A0676_ses-20241125T085421_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0676/sub-A0676_ses-20241125T172933_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0678/sub-A0678_ses-20250115T080131_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0678/sub-A0678_ses-20250122T080130_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0678/sub-A0678_ses-20250108T163711_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0678/sub-A0678_ses-20250129T075954_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0678/sub-A0678_ses-20250205T080144_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0682/sub-A0682_ses-20250108T082702_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0678/sub-A0678_ses-20250205T165357_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0682/sub-A0682_ses-20250115T082753_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0682/sub-A0682_ses-20250108T170259_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0682/sub-A0682_ses-20250122T082800_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0682/sub-A0682_ses-20250205T082736_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0682/sub-A0682_ses-20250129T082601_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0683/sub-A0683_ses-20250108T094917_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0683/sub-A0683_ses-20250108T180536_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0682/sub-A0682_ses-20250205T172004_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0683/sub-A0683_ses-20250122T092848_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0683/sub-A0683_ses-20250115T093054_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0683/sub-A0683_ses-20250129T092434_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0683/sub-A0683_ses-20250205T092829_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A0683/sub-A0683_ses-20250205T182035_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A8608/sub-A8608_ses-A8608-220107_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A8613/sub-A8613_ses-A8613-220324_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A8616/sub-A8616_ses-A8616-220620B_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001676/sub-A8618/sub-A8618_ses-A8618-220725_behavior+ecephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 406)
+Registered 406 of 406 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001676 (--missing-file-content=stream, -J 8) ===
+2026-12-24 14:20:34,776 [    INFO] Validating 406 files
+2026-12-24 14:20:47,489 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:20:47,688 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:20:48,169 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:20:48,586 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:20:48,882 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:20:48,985 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:20:49,017 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:20:49,182 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:20:50,761 [    INFO] [1/406] sub-A0667/sub-A0667_ses-20230316T095353_behavior+ophys.nwb: 2 issues
+2026-12-24 14:20:51,051 [    INFO] [2/406] sub-A8608/sub-A8608_ses-A8608-220107_behavior+ecephys.nwb: 3 issues
+2026-12-24 14:20:51,059 [    INFO] [3/406] sub-A0667/sub-A0667_ses-20230117T090936_behavior+ophys.nwb: 2 issues
+2026-12-24 14:20:51,087 [    INFO] [4/406] sub-A0667/sub-A0667_ses-20230124T091015_behavior+ophys.nwb: 2 issues
+2026-12-24 14:20:51,121 [    INFO] [5/406] sub-A0667/sub-A0667_ses-20230125T093945_behavior+ophys.nwb: 2 issues
+2026-12-24 14:20:51,206 [    INFO] [6/406] sub-A8616/sub-A8616_ses-A8616-220620B_behavior+ecephys.nwb: 3 issues
+2026-12-24 14:20:51,574 [    INFO] [7/406] sub-A0667/sub-A0667_ses-20230209T094033_behavior+ophys.nwb: 2 issues
+2026-12-24 14:20:51,589 [    INFO] [8/406] sub-A0667/sub-A0667_ses-20230213T092118_behavior+ophys.nwb: 2 issues
+2026-12-24 14:20:56,324 [    INFO] [9/406] sub-A0667/sub-A0667_ses-20230109T095928_behavior+ophys.nwb: 2 issues
+2026-12-24 14:20:57,448 [    INFO] [10/406] sub-A0667/sub-A0667_ses-20230207T094459_behavior+ophys.nwb: 2 issues
+2026-12-24 14:20:57,494 [    INFO] [11/406] sub-A0667/sub-A0667_ses-20221202T102632_behavior+ophys.nwb: 2 issues
+2026-12-24 14:20:57,603 [    INFO] [12/406] sub-A0667/sub-A0667_ses-20230120T092742_behavior+ophys.nwb: 2 issues
+2026-12-24 14:20:57,761 [    INFO] [13/406] sub-A0667/sub-A0667_ses-20230303T092736_behavior+ophys.nwb: 2 issues
+2026-12-24 14:20:57,817 [    INFO] [14/406] sub-A0667/sub-A0667_ses-20230126T095630_behavior+ophys.nwb: 2 issues
+2026-12-24 14:20:57,883 [    INFO] [15/406] sub-A0667/sub-A0667_ses-20230307T093939_behavior+ophys.nwb: 2 issues
+2026-12-24 14:20:58,064 [    INFO] [16/406] sub-A0667/sub-A0667_ses-20221209T095340_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:01,808 [    INFO] [17/406] sub-A0667/sub-A0667_ses-20230322T084212_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:03,236 [    INFO] [18/406] sub-A0667/sub-A0667_ses-20230210T095333_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:03,405 [    INFO] [19/406] sub-A0667/sub-A0667_ses-20221206T094256_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:03,584 [    INFO] [20/406] sub-A0667/sub-A0667_ses-20230223T093235_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:03,874 [    INFO] [21/406] sub-A0667/sub-A0667_ses-20230320T073514_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:04,128 [    INFO] [22/406] sub-A0667/sub-A0667_ses-20230301T093704_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:04,168 [    INFO] [23/406] sub-A0667/sub-A0667_ses-20230220T091723_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:04,279 [    INFO] [24/406] sub-A0667/sub-A0667_ses-20221212T091725_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:07,458 [    INFO] [25/406] sub-A0667/sub-A0667_ses-20230208T095450_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:08,789 [    INFO] [26/406] sub-A0667/sub-A0667_ses-20230215T101604_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:09,093 [    INFO] [27/406] sub-A0667/sub-A0667_ses-20230206T091159_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:09,296 [    INFO] [28/406] sub-A0667/sub-A0667_ses-20230202T101348_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:09,404 [    INFO] [29/406] sub-A0667/sub-A0667_ses-20230302T093721_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:09,678 [    INFO] [30/406] sub-A0667/sub-A0667_ses-20221129T100639_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:10,065 [    INFO] [31/406] sub-A0667/sub-A0667_ses-20230323T083826_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:10,412 [    INFO] [32/406] sub-A0667/sub-A0667_ses-20230306T095059_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:13,399 [    INFO] [33/406] sub-A0667/sub-A0667_ses-20230131T094812_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:14,095 [    INFO] [34/406] sub-A0667/sub-A0667_ses-20230327T084014_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:14,595 [    INFO] [35/406] sub-A0667/sub-A0667_ses-20230113T095742_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:14,940 [    INFO] [36/406] sub-A0667/sub-A0667_ses-20221122T180718_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:15,168 [    INFO] [37/406] sub-A0667/sub-A0667_ses-20221215T102039_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:15,247 [    INFO] [38/406] sub-A0667/sub-A0667_ses-20230315T090643_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:15,370 [    INFO] [39/406] sub-A0667/sub-A0667_ses-20221124T163208_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:15,616 [    INFO] [40/406] sub-A0667/sub-A0667_ses-20230308T083727_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:19,088 [    INFO] [41/406] sub-A0667/sub-A0667_ses-20230214T091320_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:19,555 [    INFO] [42/406] sub-A0667/sub-A0667_ses-20230314T095050_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:20,236 [    INFO] [43/406] sub-A0667/sub-A0667_ses-20230127T094509_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:20,626 [    INFO] [44/406] sub-A0667/sub-A0667_ses-20230119T095244_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:20,970 [    INFO] [45/406] sub-A0667/sub-A0667_ses-20221130T105302_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:21,148 [    INFO] [46/406] sub-A0667/sub-A0667_ses-20230201T095830_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:21,220 [    INFO] [47/406] sub-A0667/sub-A0667_ses-20221201T114953_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:21,541 [    INFO] [48/406] sub-A0667/sub-A0667_ses-20230227T093009_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:24,366 [    INFO] [49/406] sub-A0667/sub-A0667_ses-20230123T084928_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:25,241 [    INFO] [50/406] sub-A0667/sub-A0667_ses-20230313T094231_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:25,687 [    INFO] [51/406] sub-A0667/sub-A0667_ses-20230130T084846_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:26,119 [    INFO] [52/406] sub-A0667/sub-A0667_ses-20230116T095855_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:26,441 [    INFO] [53/406] sub-A0667/sub-A0667_ses-20230321T080920_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:26,606 [    INFO] [54/406] sub-A0667/sub-A0667_ses-20230203T094257_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:26,806 [    INFO] [55/406] sub-A0667/sub-A0667_ses-20230216T102100_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:27,177 [    INFO] [56/406] sub-A0667/sub-A0667_ses-20221205T150249_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:29,872 [    INFO] [57/406] sub-A0667/sub-A0667_ses-20221207T104252_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:30,475 [    INFO] [58/406] sub-A0667/sub-A0667_ses-20230330T090240_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:31,324 [    INFO] [59/406] sub-A0667/sub-A0667_ses-20221128T103924_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:31,519 [    INFO] [60/406] sub-A0667/sub-A0667_ses-20230309T090740_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:31,621 [    INFO] [61/406] sub-A0667/sub-A0667_ses-20221125T163002_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:32,053 [    INFO] [62/406] sub-A0667/sub-A0667_ses-20221208T111628_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:32,306 [    INFO] [63/406] sub-A0667/sub-A0667_ses-20230217T094648_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:32,828 [    INFO] [64/406] sub-A0667/sub-A0667_ses-20230228T092727_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:35,428 [    INFO] [65/406] sub-A0667/sub-A0667_ses-20230111T100834_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:35,848 [    INFO] [66/406] sub-A0667/sub-A0667_ses-20221213T103650_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:36,905 [    INFO] [67/406] sub-A0667/sub-A0667_ses-20230110T091139_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:37,070 [    INFO] [68/406] sub-A0667/sub-A0667_ses-20230328T085224_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:37,129 [    INFO] [69/406] sub-A0667/sub-A0667_ses-20230224T092917_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:37,341 [    INFO] [70/406] sub-A0667/sub-A0667_ses-20221214T092547_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:37,619 [    INFO] [71/406] sub-A0667/sub-A0667_ses-20230221T092255_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:38,422 [    INFO] [72/406] sub-A0667/sub-A0667_ses-20230222T093119_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:41,156 [    INFO] [73/406] sub-A0667/sub-A0667_ses-20230118T100934_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:41,357 [    INFO] [74/406] sub-A0667/sub-A0667_ses-20221216T103450_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:42,382 [    INFO] [75/406] sub-A0667/sub-A0667_ses-20230329T075418_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:42,434 [    INFO] [76/406] sub-A0667/sub-A0667_ses-20221123T162616_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:42,653 [    INFO] [77/406] sub-A0667/sub-A0667_ses-20230112T095314_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:43,082 [    INFO] [78/406] sub-A8613/sub-A8613_ses-A8613-220324_behavior+ecephys.nwb: 5 issues
+2026-12-24 14:21:43,103 [    INFO] [79/406] sub-A0642/sub-A0642_ses-20211021T145322_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:44,109 [    INFO] [80/406] sub-A0642/sub-A0642_ses-20210423T094718_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:47,098 [    INFO] [81/406] sub-A0642/sub-A0642_ses-20211012T143745_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:47,105 [    INFO] [82/406] sub-A0642/sub-A0642_ses-20210419T105854_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:48,069 [    INFO] [83/406] sub-A0642/sub-A0642_ses-20210531T175501_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:48,139 [    INFO] [84/406] sub-A0642/sub-A0642_ses-20210427T165147_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:48,787 [    INFO] [85/406] sub-A0642/sub-A0642_ses-20210503T173403_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:48,979 [    INFO] [86/406] sub-A0642/sub-A0642_ses-20210603T102653_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:49,213 [    INFO] [87/406] sub-A0642/sub-A0642_ses-20210618T101603_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:49,878 [    INFO] [88/406] sub-A0642/sub-A0642_ses-20210622T100545_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:52,713 [    INFO] [89/406] sub-A0642/sub-A0642_ses-20210521T151523_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:52,848 [    INFO] [90/406] sub-A0642/sub-A0642_ses-20210709T103637_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:53,553 [    INFO] [91/406] sub-A0642/sub-A0642_ses-20210506T180823_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:53,860 [    INFO] [92/406] sub-A0642/sub-A0642_ses-20210928T101347_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:54,358 [    INFO] [93/406] sub-A0642/sub-A0642_ses-20210526T171817_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:54,722 [    INFO] [94/406] sub-A0642/sub-A0642_ses-20210513T194158_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:55,252 [    INFO] [95/406] sub-A0642/sub-A0642_ses-20210430T094439_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:55,541 [    INFO] [96/406] sub-A0642/sub-A0642_ses-20210621T101130_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:58,602 [    INFO] [97/406] sub-A0642/sub-A0642_ses-20210507T184451_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:58,703 [    INFO] [98/406] sub-A0642/sub-A0642_ses-20210528T162319_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:59,061 [    INFO] [99/406] sub-A0642/sub-A0642_ses-20210625T102600_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:59,670 [    INFO] [100/406] sub-A0642/sub-A0642_ses-20210624T101933_behavior+ophys.nwb: 2 issues
+2026-12-24 14:21:59,841 [    INFO] [101/406] sub-A0642/sub-A0642_ses-20210601T111030_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:00,012 [    INFO] [102/406] sub-A0642/sub-A0642_ses-20211015T111814_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:00,965 [    INFO] [103/406] sub-A0642/sub-A0642_ses-20210617T100512_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:01,336 [    INFO] [104/406] sub-A0642/sub-A0642_ses-20210623T091853_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:04,365 [    INFO] [105/406] sub-A0642/sub-A0642_ses-20210429T171311_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:04,430 [    INFO] [106/406] sub-A0642/sub-A0642_ses-20211005T134327_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:04,475 [    INFO] [107/406] sub-A0642/sub-A0642_ses-20210514T191013_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:05,344 [    INFO] [108/406] sub-A0642/sub-A0642_ses-20210517T151053_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:05,503 [    INFO] [109/406] sub-A0642/sub-A0642_ses-20210616T110039_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:05,545 [    INFO] [110/406] sub-A0642/sub-A0642_ses-20210524T161936_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:06,778 [    INFO] [111/406] sub-A0642/sub-A0642_ses-20210706T103623_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:06,929 [    INFO] [112/406] sub-A0642/sub-A0642_ses-20210504T160612_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:09,982 [    INFO] [113/406] sub-A0642/sub-A0642_ses-20211001T094034_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:10,016 [    INFO] [114/406] sub-A0642/sub-A0642_ses-20210602T115150_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:10,342 [    INFO] [115/406] sub-A0642/sub-A0642_ses-20210510T192710_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:10,760 [    INFO] [116/406] sub-A0642/sub-A0642_ses-20211020T110612_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:11,094 [    INFO] [117/406] sub-A0642/sub-A0642_ses-20210520T151610_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:11,171 [    INFO] [118/406] sub-A0642/sub-A0642_ses-20211006T092639_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:12,343 [    INFO] [119/406] sub-A0642/sub-A0642_ses-20211014T094620_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:12,747 [    INFO] [120/406] sub-A0642/sub-A0642_ses-20210428T190733_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:15,844 [    INFO] [121/406] sub-A0642/sub-A0642_ses-20210708T105550_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:15,858 [    INFO] [122/406] sub-A0642/sub-A0642_ses-20210421T102538_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:15,966 [    INFO] [123/406] sub-A0642/sub-A0642_ses-20211019T113454_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:16,305 [    INFO] [124/406] sub-A0642/sub-A0642_ses-20210505T195713_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:16,808 [    INFO] [125/406] sub-A0642/sub-A0642_ses-20210615T100554_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:16,987 [    INFO] [126/406] sub-A0642/sub-A0642_ses-20210707T102501_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:18,401 [    INFO] [127/406] sub-A0642/sub-A0642_ses-20210701T100907_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:18,425 [    INFO] [128/406] sub-A0642/sub-A0642_ses-20211007T093447_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:21,406 [    INFO] [129/406] sub-A0642/sub-A0642_ses-20210929T092703_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:22,189 [    INFO] [130/406] sub-A0642/sub-A0642_ses-20210609T153124_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:22,219 [    INFO] [131/406] sub-A0642/sub-A0642_ses-20210604T161415_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:22,248 [    INFO] [132/406] sub-A0642/sub-A0642_ses-20210426T171602_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:22,415 [    INFO] [133/406] sub-A0642/sub-A0642_ses-20210629T115931_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:22,576 [    INFO] [134/406] sub-A0642/sub-A0642_ses-20210608T145904_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:24,083 [    INFO] [135/406] sub-A0642/sub-A0642_ses-20210930T092825_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:24,235 [    INFO] [136/406] sub-A0642/sub-A0642_ses-20211013T092212_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:27,124 [    INFO] [137/406] sub-A0642/sub-A0642_ses-20211008T110837_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:28,145 [    INFO] [138/406] sub-A0642/sub-A0642_ses-20210607T155824_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:28,458 [    INFO] [139/406] sub-A0642/sub-A0642_ses-20210512T172420_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:28,480 [    INFO] [140/406] sub-A0642/sub-A0642_ses-20210422T100546_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:28,605 [    INFO] [141/406] sub-A0642/sub-A0642_ses-20210525T170759_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:28,624 [    INFO] [142/406] sub-A0642/sub-A0642_ses-20210511T162712_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:30,050 [    INFO] [143/406] sub-A0642/sub-A0642_ses-20210519T165648_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:30,063 [    INFO] [144/406] sub-A0642/sub-A0642_ses-20210527T164142_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:32,679 [    INFO] [145/406] sub-A0642/sub-A0642_ses-20210705T102926_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:33,902 [    INFO] [146/406] sub-A0642/sub-A0642_ses-20210518T162326_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:33,913 [    INFO] [147/406] sub-A0642/sub-A0642_ses-20210420T174437_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:34,152 [    INFO] [148/406] sub-A0670/sub-A0670_ses-20230127T105609_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:34,415 [    INFO] [149/406] sub-A0670/sub-A0670_ses-20230301T102800_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:34,689 [    INFO] [150/406] sub-A0642/sub-A0642_ses-20210630T103049_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:35,633 [    INFO] [151/406] sub-A0670/sub-A0670_ses-20230117T095843_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:35,873 [    INFO] [152/406] sub-A0670/sub-A0670_ses-20230124T095905_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:38,101 [    INFO] [153/406] sub-A0670/sub-A0670_ses-20221216T112855_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:39,496 [    INFO] [154/406] sub-A0670/sub-A0670_ses-20221207T114316_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:39,520 [    INFO] [155/406] sub-A0670/sub-A0670_ses-20230327T093210_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:39,756 [    INFO] [156/406] sub-A0670/sub-A0670_ses-20230217T103748_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:40,107 [    INFO] [157/406] sub-A0670/sub-A0670_ses-20230328T094340_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:40,256 [    INFO] [158/406] sub-A0670/sub-A0670_ses-20221123T172038_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:41,044 [    INFO] [159/406] sub-A0670/sub-A0670_ses-20230228T101903_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:41,498 [    INFO] [160/406] sub-A0670/sub-A0670_ses-20230130T093921_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:44,108 [    INFO] [161/406] sub-A0670/sub-A0670_ses-20230202T110645_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:45,089 [    INFO] [162/406] sub-A0670/sub-A0670_ses-20230307T103510_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:45,334 [    INFO] [163/406] sub-A0670/sub-A0670_ses-20230220T101012_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:45,425 [    INFO] [164/406] sub-A0670/sub-A0670_ses-20230303T101644_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:45,722 [    INFO] [165/406] sub-A0670/sub-A0670_ses-20221201T124317_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:45,816 [    INFO] [166/406] sub-A0670/sub-A0670_ses-20221212T100649_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:46,710 [    INFO] [167/406] sub-A0670/sub-A0670_ses-20230322T093428_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:46,994 [    INFO] [168/406] sub-A0670/sub-A0670_ses-20221125T172230_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:49,386 [    INFO] [169/406] sub-A0670/sub-A0670_ses-20230308T092736_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:50,390 [    INFO] [170/406] sub-A0670/sub-A0670_ses-20230316T104444_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:51,186 [    INFO] [171/406] sub-A0670/sub-A0670_ses-20221129T105813_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:51,223 [    INFO] [172/406] sub-A0670/sub-A0670_ses-20230227T102013_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:51,281 [    INFO] [173/406] sub-A0670/sub-A0670_ses-20230109T105544_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:51,414 [    INFO] [174/406] sub-A0670/sub-A0670_ses-20230208T104513_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:52,127 [    INFO] [175/406] sub-A0670/sub-A0670_ses-20230111T105827_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:52,695 [    INFO] [176/406] sub-A0670/sub-A0670_ses-20230222T102230_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:54,756 [    INFO] [177/406] sub-A0670/sub-A0670_ses-20230201T105059_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:56,045 [    INFO] [178/406] sub-A0670/sub-A0670_ses-20230120T101645_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:56,806 [    INFO] [179/406] sub-A0670/sub-A0670_ses-20221130T114833_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:56,882 [    INFO] [180/406] sub-A0670/sub-A0670_ses-20221202T111935_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:57,079 [    INFO] [181/406] sub-A0670/sub-A0670_ses-20230329T084616_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:57,193 [    INFO] [182/406] sub-A0670/sub-A0670_ses-20221122T190821_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:57,916 [    INFO] [183/406] sub-A0670/sub-A0670_ses-20230110T100854_behavior+ophys.nwb: 2 issues
+2026-12-24 14:22:58,563 [    INFO] [184/406] sub-A0670/sub-A0670_ses-20221213T113324_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:00,227 [    INFO] [185/406] sub-A0670/sub-A0670_ses-20230320T091938_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:01,683 [    INFO] [186/406] sub-A0670/sub-A0670_ses-20230209T103102_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:02,763 [    INFO] [187/406] sub-A0670/sub-A0670_ses-20230214T102302_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:02,817 [    INFO] [188/406] sub-A0670/sub-A0670_ses-20230330T095444_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:03,010 [    INFO] [189/406] sub-A0670/sub-A0670_ses-20230306T104347_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:03,186 [    INFO] [190/406] sub-A0670/sub-A0670_ses-20230215T110625_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:03,537 [    INFO] [191/406] sub-A0670/sub-A0670_ses-20230313T103403_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:04,545 [    INFO] [192/406] sub-A0670/sub-A0670_ses-20230309T095648_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:05,931 [    INFO] [193/406] sub-A0670/sub-A0670_ses-20230321T090110_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:07,076 [    INFO] [194/406] sub-A0670/sub-A0670_ses-20230203T103925_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:08,238 [    INFO] [195/406] sub-A0670/sub-A0670_ses-20230123T094908_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:08,691 [    INFO] [196/406] sub-A0670/sub-A0670_ses-20230119T104255_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:08,771 [    INFO] [197/406] sub-A0670/sub-A0670_ses-20230323T094829_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:09,162 [    INFO] [198/406] sub-A0670/sub-A0670_ses-20230116T105355_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:09,355 [    INFO] [199/406] sub-A0670/sub-A0670_ses-20230216T111210_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:10,444 [    INFO] [200/406] sub-A0670/sub-A0670_ses-20230206T100404_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:11,947 [    INFO] [201/406] sub-A0670/sub-A0670_ses-20230118T110928_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:13,033 [    INFO] [202/406] sub-A0670/sub-A0670_ses-20221215T113548_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:13,719 [    INFO] [203/406] sub-A0670/sub-A0670_ses-20221205T160403_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:14,150 [    INFO] [204/406] sub-A0670/sub-A0670_ses-20230126T110434_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:14,393 [    INFO] [205/406] sub-A0670/sub-A0670_ses-20230125T103115_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:15,152 [    INFO] [206/406] sub-A0670/sub-A0670_ses-20221214T103154_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:15,259 [    INFO] [207/406] sub-A0670/sub-A0670_ses-20230213T101021_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:16,323 [    INFO] [208/406] sub-A0670/sub-A0670_ses-20230224T101918_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:17,719 [    INFO] [209/406] sub-A0670/sub-A0670_ses-20221206T103235_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:18,894 [    INFO] [210/406] sub-A0670/sub-A0670_ses-20230131T103738_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:19,391 [    INFO] [211/406] sub-A0670/sub-A0670_ses-20230315T095305_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:20,084 [    INFO] [212/406] sub-A0670/sub-A0670_ses-20230113T105844_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:20,095 [    INFO] [213/406] sub-A0670/sub-A0670_ses-20221128T113741_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:20,792 [    INFO] [214/406] sub-A0670/sub-A0670_ses-20230207T103447_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:20,990 [    INFO] [215/406] sub-A0670/sub-A0670_ses-20221124T172540_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:21,752 [    INFO] [216/406] sub-A0670/sub-A0670_ses-20221209T104337_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:23,319 [    INFO] [217/406] sub-A0670/sub-A0670_ses-20230302T104537_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:24,382 [    INFO] [218/406] sub-A0670/sub-A0670_ses-20230223T102247_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:24,822 [    INFO] [219/406] sub-A0670/sub-A0670_ses-20230210T104413_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:25,424 [    INFO] [220/406] sub-A0670/sub-A0670_ses-20221208T120832_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:25,533 [    INFO] [221/406] sub-A0670/sub-A0670_ses-20230112T104200_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:26,246 [    INFO] [222/406] sub-A0670/sub-A0670_ses-20230221T101421_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:26,281 [    INFO] [223/406] sub-A0670/sub-A0670_ses-20230314T104600_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:27,209 [    INFO] [224/406] sub-A0682/sub-A0682_ses-20250122T082800_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:28,760 [    INFO] [225/406] sub-A0682/sub-A0682_ses-20250108T170259_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:29,682 [    INFO] [226/406] sub-A0682/sub-A0682_ses-20250115T082753_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:30,167 [    INFO] [227/406] sub-A0682/sub-A0682_ses-20250129T082601_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:30,509 [    INFO] [228/406] sub-A0682/sub-A0682_ses-20250205T082736_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:30,905 [    INFO] [229/406] sub-A0682/sub-A0682_ses-20250108T082702_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:31,472 [    INFO] [230/406] sub-A8618/sub-A8618_ses-A8618-220725_behavior+ecephys.nwb: 4 issues
+2026-12-24 14:23:31,936 [    INFO] [231/406] sub-A0682/sub-A0682_ses-20250205T172004_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:32,725 [    INFO] [232/406] sub-A0676/sub-A0676_ses-20241125T172933_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:34,149 [    INFO] [233/406] sub-A0676/sub-A0676_ses-20241028T085353_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:35,668 [    INFO] [234/406] sub-A0676/sub-A0676_ses-20241125T085421_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:36,148 [    INFO] [235/406] sub-A0676/sub-A0676_ses-20241104T085121_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:36,348 [    INFO] [236/406] sub-A0676/sub-A0676_ses-20241028T172454_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:36,691 [    INFO] [237/406] sub-A0676/sub-A0676_ses-20241111T082509_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:37,206 [    INFO] [238/406] sub-A0676/sub-A0676_ses-20241118T085220_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:37,338 [    INFO] [239/406] sub-A0662/sub-A0662_ses-20221005T100923_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:38,176 [    INFO] [240/406] sub-A0662/sub-A0662_ses-20221019T090814_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:39,610 [    INFO] [241/406] sub-A0662/sub-A0662_ses-20221010T095715_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:41,039 [    INFO] [242/406] sub-A0662/sub-A0662_ses-20221212T085120_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:41,818 [    INFO] [243/406] sub-A0662/sub-A0662_ses-20221020T092649_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:41,974 [    INFO] [244/406] sub-A0662/sub-A0662_ses-20221007T100239_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:42,176 [    INFO] [245/406] sub-A0662/sub-A0662_ses-20221216T100845_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:42,786 [    INFO] [246/406] sub-A0662/sub-A0662_ses-20221011T092558_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:42,966 [    INFO] [247/406] sub-A0662/sub-A0662_ses-20221012T091610_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:43,792 [    INFO] [248/406] sub-A0662/sub-A0662_ses-20220906T162009_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:45,083 [    INFO] [249/406] sub-A0662/sub-A0662_ses-20221213T100900_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:46,757 [    INFO] [250/406] sub-A0662/sub-A0662_ses-20221101T104715_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:47,479 [    INFO] [251/406] sub-A0662/sub-A0662_ses-20220916T150320_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:47,726 [    INFO] [252/406] sub-A0662/sub-A0662_ses-20221128T100731_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:47,742 [    INFO] [253/406] sub-A0662/sub-A0662_ses-20221114T101446_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:48,039 [    INFO] [254/406] sub-A0662/sub-A0662_ses-20221102T092933_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:48,086 [    INFO] [255/406] sub-A0662/sub-A0662_ses-20221115T102401_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:49,435 [    INFO] [256/406] sub-A0662/sub-A0662_ses-20221215T095506_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:50,664 [    INFO] [257/406] sub-A0662/sub-A0662_ses-20220930T145051_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:52,049 [    INFO] [258/406] sub-A0662/sub-A0662_ses-20220929T114919_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:52,739 [    INFO] [259/406] sub-A0662/sub-A0662_ses-20221121T121709_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:53,154 [    INFO] [260/406] sub-A0662/sub-A0662_ses-20221201T112230_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:53,226 [    INFO] [261/406] sub-A0662/sub-A0662_ses-20221206T091658_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:53,862 [    INFO] [262/406] sub-A0662/sub-A0662_ses-20220914T150611_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:54,109 [    INFO] [263/406] sub-A0662/sub-A0662_ses-20220919T154819_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:55,009 [    INFO] [264/406] sub-A0662/sub-A0662_ses-20221013T093908_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:55,882 [    INFO] [265/406] sub-A0662/sub-A0662_ses-20221208T105129_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:57,518 [    INFO] [266/406] sub-A0662/sub-A0662_ses-20220928T165408_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:58,210 [    INFO] [267/406] sub-A0662/sub-A0662_ses-20221103T084527_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:58,890 [    INFO] [268/406] sub-A0662/sub-A0662_ses-20221018T085448_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:59,756 [    INFO] [269/406] sub-A0662/sub-A0662_ses-20221025T093045_behavior+ophys.nwb: 2 issues
+2026-12-24 14:23:59,990 [    INFO] [270/406] sub-A0662/sub-A0662_ses-20221130T102524_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:00,000 [    INFO] [271/406] sub-A0662/sub-A0662_ses-20221124T160142_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:00,370 [    INFO] [272/406] sub-A0662/sub-A0662_ses-20221024T091449_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:01,429 [    INFO] [273/406] sub-A0662/sub-A0662_ses-20221004T133744_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:02,951 [    INFO] [274/406] sub-A0662/sub-A0662_ses-20220829T185721_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:03,866 [    INFO] [275/406] sub-A0662/sub-A0662_ses-20220912T142349_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:04,096 [    INFO] [276/406] sub-A0662/sub-A0662_ses-20220901T114702_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:05,515 [    INFO] [277/406] sub-A0662/sub-A0662_ses-20221014T093854_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:05,578 [    INFO] [278/406] sub-A0662/sub-A0662_ses-20221117T110207_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:05,773 [    INFO] [279/406] sub-A0662/sub-A0662_ses-20221125T160316_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:05,868 [    INFO] [280/406] sub-A0662/sub-A0662_ses-20221017T084546_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:06,695 [    INFO] [281/406] sub-A0662/sub-A0662_ses-20221104T155911_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:08,641 [    INFO] [282/406] sub-A0662/sub-A0662_ses-20221003T170831_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:09,349 [    INFO] [283/406] sub-A0662/sub-A0662_ses-20220915T154810_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:09,470 [    INFO] [284/406] sub-A0662/sub-A0662_ses-20221207T101522_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:10,807 [    INFO] [285/406] sub-A0662/sub-A0662_ses-20221122T160053_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:11,213 [    INFO] [286/406] sub-A0662/sub-A0662_ses-20221108T092622_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:11,316 [    INFO] [287/406] sub-A0662/sub-A0662_ses-20221110T093506_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:11,605 [    INFO] [288/406] sub-A0662/sub-A0662_ses-20221214T085749_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:12,581 [    INFO] [289/406] sub-A0662/sub-A0662_ses-20220923T133233_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:14,517 [    INFO] [290/406] sub-A0662/sub-A0662_ses-20220927T141601_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:14,563 [    INFO] [291/406] sub-A0662/sub-A0662_ses-20221123T155715_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:14,909 [    INFO] [292/406] sub-A0662/sub-A0662_ses-20220926T145622_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:16,271 [    INFO] [293/406] sub-A0662/sub-A0662_ses-20221202T095636_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:16,976 [    INFO] [294/406] sub-A0662/sub-A0662_ses-20221006T092829_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:17,086 [    INFO] [295/406] sub-A0662/sub-A0662_ses-20221021T094208_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:17,510 [    INFO] [296/406] sub-A0662/sub-A0662_ses-20220902T104801_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:18,414 [    INFO] [297/406] sub-A0662/sub-A0662_ses-20220913T145312_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:20,440 [    INFO] [298/406] sub-A0662/sub-A0662_ses-20220830T100848_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:20,528 [    INFO] [299/406] sub-A0662/sub-A0662_ses-20220831T101600_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:21,451 [    INFO] [300/406] sub-A0662/sub-A0662_ses-20221116T103709_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:22,497 [    INFO] [301/406] sub-A0662/sub-A0662_ses-20221027T092721_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:22,617 [    INFO] [302/406] sub-A0662/sub-A0662_ses-20220909T104147_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:23,244 [    INFO] [303/406] sub-A0662/sub-A0662_ses-20220908T110205_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:23,350 [    INFO] [304/406] sub-A0662/sub-A0662_ses-20221107T131450_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:23,832 [    INFO] [305/406] sub-A0662/sub-A0662_ses-20221205T143533_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:25,885 [    INFO] [306/406] sub-A0662/sub-A0662_ses-20221129T093958_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:28,913 [    INFO] [307/406] sub-A0662/sub-A0662_ses-20221209T092758_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:28,984 [    INFO] [308/406] sub-A0662/sub-A0662_ses-20220907T155454_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:29,016 [    INFO] [309/406] sub-A0662/sub-A0662_ses-20221109T102004_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:29,776 [    INFO] [310/406] sub-A0662/sub-A0662_ses-20220905T142133_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:29,848 [    INFO] [311/406] sub-A0683/sub-A0683_ses-20250108T180536_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:29,851 [    INFO] [312/406] sub-A0683/sub-A0683_ses-20250205T182035_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:29,925 [    INFO] [313/406] sub-A0683/sub-A0683_ses-20250205T092829_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:31,546 [    INFO] [314/406] sub-A0683/sub-A0683_ses-20250115T093054_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:34,482 [    INFO] [315/406] sub-A0683/sub-A0683_ses-20250129T092434_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:34,678 [    INFO] [316/406] sub-A0683/sub-A0683_ses-20250122T092848_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:34,701 [    INFO] [317/406] sub-A0683/sub-A0683_ses-20250108T094917_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:35,338 [    INFO] [318/406] sub-A0678/sub-A0678_ses-20250115T080131_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:35,508 [    INFO] [319/406] sub-A0678/sub-A0678_ses-20250205T165357_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:35,699 [    INFO] [320/406] sub-A0678/sub-A0678_ses-20250122T080130_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:35,808 [    INFO] [321/406] sub-A0678/sub-A0678_ses-20250129T075954_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:37,057 [    INFO] [322/406] sub-A0678/sub-A0678_ses-20250108T075959_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:40,074 [    INFO] [323/406] sub-A0678/sub-A0678_ses-20250108T163711_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:40,409 [    INFO] [324/406] sub-A0678/sub-A0678_ses-20250205T080144_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:41,080 [    INFO] [325/406] sub-A0671/sub-A0671_ses-20241104T082637_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:41,157 [    INFO] [326/406] sub-A0671/sub-A0671_ses-20241111T085032_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:41,204 [    INFO] [327/406] sub-A0671/sub-A0671_ses-20241125T082820_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:41,796 [    INFO] [328/406] sub-A0671/sub-A0671_ses-20241028T165006_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:42,145 [    INFO] [329/406] sub-A0671/sub-A0671_ses-20241125T170329_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:42,985 [    INFO] [330/406] sub-A0671/sub-A0671_ses-20241118T082545_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:45,664 [    INFO] [331/406] sub-A0671/sub-A0671_ses-20241028T082822_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:46,191 [    INFO] [332/406] sub-A0668/sub-A0668_ses-20230130T091340_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:46,834 [    INFO] [333/406] sub-A0668/sub-A0668_ses-20230214T093808_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:46,879 [    INFO] [334/406] sub-A0668/sub-A0668_ses-20230215T104125_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:47,359 [    INFO] [335/406] sub-A0668/sub-A0668_ses-20230228T095320_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:47,364 [    INFO] [336/406] sub-A0668/sub-A0668_ses-20230227T095553_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:48,180 [    INFO] [337/406] sub-A0668/sub-A0668_ses-20221212T094233_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:48,423 [    INFO] [338/406] sub-A0668/sub-A0668_ses-20230322T090833_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:51,671 [    INFO] [339/406] sub-A0668/sub-A0668_ses-20230303T095237_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:51,758 [    INFO] [340/406] sub-A0668/sub-A0668_ses-20230131T101311_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:52,683 [    INFO] [341/406] sub-A0668/sub-A0668_ses-20221209T101834_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:52,891 [    INFO] [342/406] sub-A0668/sub-A0668_ses-20230330T092809_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:53,132 [    INFO] [343/406] sub-A0668/sub-A0668_ses-20221216T110321_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:53,156 [    INFO] [344/406] sub-A0668/sub-A0668_ses-20230120T095234_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:53,637 [    INFO] [345/406] sub-A0668/sub-A0668_ses-20230323T090424_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:54,424 [    INFO] [346/406] sub-A0668/sub-A0668_ses-20221208T114238_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:57,463 [    INFO] [347/406] sub-A0668/sub-A0668_ses-20221125T165621_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:57,616 [    INFO] [348/406] sub-A0668/sub-A0668_ses-20230117T093357_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:58,580 [    INFO] [349/406] sub-A0668/sub-A0668_ses-20230210T101851_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:58,830 [    INFO] [350/406] sub-A0668/sub-A0668_ses-20230217T101209_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:59,213 [    INFO] [351/406] sub-A0668/sub-A0668_ses-20230308T090249_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:59,452 [    INFO] [352/406] sub-A0668/sub-A0668_ses-20230314T101759_behavior+ophys.nwb: 2 issues
+2026-12-24 14:24:59,533 [    INFO] [353/406] sub-A0668/sub-A0668_ses-20230202T103850_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:00,455 [    INFO] [354/406] sub-A0668/sub-A0668_ses-20230315T092955_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:03,420 [    INFO] [355/406] sub-A0668/sub-A0668_ses-20230113T103305_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:03,563 [    INFO] [356/406] sub-A0668/sub-A0668_ses-20221214T100527_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:04,256 [    INFO] [357/406] sub-A0668/sub-A0668_ses-20230329T082026_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:04,384 [    INFO] [358/406] sub-A0668/sub-A0668_ses-20230206T093755_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:05,222 [    INFO] [359/406] sub-A0668/sub-A0668_ses-20230213T094559_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:05,392 [    INFO] [360/406] sub-A0668/sub-A0668_ses-20230109T102658_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:05,398 [    INFO] [361/406] sub-A0668/sub-A0668_ses-20230118T103430_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:06,619 [    INFO] [362/406] sub-A0668/sub-A0668_ses-20221205T153043_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:09,280 [    INFO] [363/406] sub-A0668/sub-A0668_ses-20230123T092256_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:09,299 [    INFO] [364/406] sub-A0668/sub-A0668_ses-20230207T100945_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:09,798 [    INFO] [365/406] sub-A0668/sub-A0668_ses-20230112T101744_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:10,274 [    INFO] [366/406] sub-A0668/sub-A0668_ses-20230320T083313_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:10,645 [    INFO] [367/406] sub-A0668/sub-A0668_ses-20230124T093502_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:11,104 [    INFO] [368/406] sub-A0668/sub-A0668_ses-20230220T094411_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:11,115 [    INFO] [369/406] sub-A0668/sub-A0668_ses-20221122T183842_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:12,460 [    INFO] [370/406] sub-A0668/sub-A0668_ses-20230111T103323_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:15,255 [    INFO] [371/406] sub-A0668/sub-A0668_ses-20221128T110523_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:15,396 [    INFO] [372/406] sub-A0668/sub-A0668_ses-20230302T102110_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:15,473 [    INFO] [373/406] sub-A0668/sub-A0668_ses-20221215T111046_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:15,889 [    INFO] [374/406] sub-A0668/sub-A0668_ses-20230316T101918_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:16,126 [    INFO] [375/406] sub-A0668/sub-A0668_ses-20230327T090637_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:16,773 [    INFO] [376/406] sub-A0668/sub-A0668_ses-20230222T095612_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:16,865 [    INFO] [377/406] sub-A0668/sub-A0668_ses-20230301T100233_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:18,190 [    INFO] [378/406] sub-A0668/sub-A0668_ses-20230306T101749_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:21,180 [    INFO] [379/406] sub-A0668/sub-A0668_ses-20230224T095436_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:21,382 [    INFO] [380/406] sub-A0668/sub-A0668_ses-20230216T104628_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:21,662 [    INFO] [381/406] sub-A0668/sub-A0668_ses-20221130T112039_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:21,801 [    INFO] [382/406] sub-A0668/sub-A0668_ses-20230125T100620_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:21,840 [    INFO] [383/406] sub-A0668/sub-A0668_ses-20230221T094932_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:22,114 [    INFO] [384/406] sub-A0668/sub-A0668_ses-20230313T100824_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:22,658 [    INFO] [385/406] sub-A0668/sub-A0668_ses-20230116T102826_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:23,819 [    INFO] [386/406] sub-A0668/sub-A0668_ses-20221207T110744_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:26,894 [    INFO] [387/406] sub-A0668/sub-A0668_ses-20230208T102033_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:27,723 [    INFO] [388/406] sub-A0668/sub-A0668_ses-20230201T102417_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:27,937 [    INFO] [389/406] sub-A0668/sub-A0668_ses-20230110T093640_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:28,025 [    INFO] [390/406] sub-A0668/sub-A0668_ses-20230127T103102_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:28,037 [    INFO] [391/406] sub-A0668/sub-A0668_ses-20221213T110731_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:28,071 [    INFO] [392/406] sub-A0668/sub-A0668_ses-20230203T100748_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:28,470 [    INFO] [393/406] sub-A0668/sub-A0668_ses-20230309T093219_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:29,675 [    INFO] [394/406] sub-A0668/sub-A0668_ses-20230119T101805_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:32,576 [    INFO] [395/406] sub-A0668/sub-A0668_ses-20221201T121616_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:33,722 [    INFO] [396/406] sub-A0668/sub-A0668_ses-20221206T100734_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:33,749 [    INFO] [397/406] sub-A0668/sub-A0668_ses-20221123T165247_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:34,113 [    INFO] [398/406] sub-A0668/sub-A0668_ses-20230328T091737_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:34,199 [    INFO] [399/406] sub-A0668/sub-A0668_ses-20230209T100533_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:34,474 [    INFO] [400/406] sub-A0668/sub-A0668_ses-20230223T095748_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:34,553 [    INFO] [401/406] sub-A0668/sub-A0668_ses-20221202T105258_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:35,466 [    INFO] [402/406] sub-A0668/sub-A0668_ses-20230307T101034_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:38,251 [    INFO] [403/406] sub-A0668/sub-A0668_ses-20221124T165949_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:39,462 [    INFO] [404/406] sub-A0668/sub-A0668_ses-20230126T102214_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:39,713 [    INFO] [405/406] sub-A0668/sub-A0668_ses-20230321T083457_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:39,758 [    INFO] [406/406] sub-A0668/sub-A0668_ses-20221129T103141_behavior+ophys.nwb: 2 issues
+2026-12-24 14:25:41,193 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1225
+By severity:
+  ERROR: 1
+  WARNING: 818
+  INFO: 406
+By validator:
+  nwbinspector: 819
+  dandi: 406
+By standard:
+  N/A: 819
+  DANDI-LAYOUT: 406
+2026-12-24 14:25:41,195 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.20.32Z-4499.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-24 14:25:41,995 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.25.41Z-92151.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001676/001676/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001676/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-24T14:25:44+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001676 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001676 --output ./derivatives bash './code/run.sh' '.' '001676' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001676/draft/dandiset.yaml?versionId=POcYtE2NWGkm4BssZehOBEVl7E81nLii'
+Log files location: ./logs/duct_
+Wall Clock Time: 317.449 sec
+Memory Peak Usage (RSS): 2.5 GB
+Memory Average Usage (RSS): 2.2 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 208.9 GB
+Memory Peak Percentage: 14.20%
+Memory Average Percentage: 12.65%
+CPU Peak Usage: 490.30%
+Average CPU Usage: 129.39%
+
